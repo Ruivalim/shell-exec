@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/Ruivalim/shell-exec/compare/v0.2.0...v0.2.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @backstage/plugin-scaffolder-node to v1 ([#10](https://github.com/Ruivalim/shell-exec/issues/10)) ([2196b85](https://github.com/Ruivalim/shell-exec/commit/2196b85b138baaccf6622d7a68c61446be3b4c4f))
+
 ## 0.2.0
 
 ### Breaking
